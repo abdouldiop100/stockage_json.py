@@ -4,19 +4,19 @@ FICHIER = "data.json"
 
 
 def lire():
-    # Lire le fichier JSON
+    
     try:
         f = open(FICHIER, "r")
         data = json.load(f)
         f.close()
         return data
     except:
-        # Si erreur (fichier absent ou mauvais format)
+        
         return {}
 
 
 def ecrire(data):
-    # Écrire dans le fichier JSON
+    
     try:
         f = open(FICHIER, "w")
         json.dump(data, f)
